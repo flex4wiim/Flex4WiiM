@@ -1,67 +1,59 @@
-Flex4WiiM
+# Flex4WiiM
 
 An independent Android controller for WiiM devices.
 
-Flex4WiiM brings device selection, saved groups, playback controls and scenes together in one interface. It is designed to complement WiiM Home and make everyday listening setups easier to manage.
+Flex4WiiM brings device selection, saved groups, playback controls and scenes together in one interface. It complements WiiM Home and makes everyday listening setups easier to manage. For example, a single scene button can select the kitchen speaker and start your favorite radio station.
 
-Main features
+[Explore Flex4WiiM with screenshots](https://flex4wiim.github.io/Flex4WiiM/about.html) · [Download the APK](https://github.com/flex4wiim/Flex4WiiM/releases) · [Open the illustrated user guide](https://flex4wiim.github.io/Flex4WiiM/manual-en.html)
 
-- Multi-Preset (Beta): Create your own device or group presets with input, output, EQ and volume settings. In addition to the WiiM presets, you can add up to 24 custom preset buttons.
-- Actions (Beta): This is a new feature that allows you to run multiple presets simultaneously. Run WiiM and F4W presets in your chosen order, across the same or different devices and groups. Actions can be enabled in Settings.
-- One-tap device and group switching — Select an individual device or switch to a saved group configuration with a single tap.
-- App-managed stereo pairs — Create a stereo pair with left/right channel assignments and linked volume. These pairs can also be included in larger groups.
-- Up to 500 scenes — Save scene buttons that recall a device or group configuration and optionally start a preset, music folder or network stream.
-- Full-screen control — Handle many everyday tasks without leaving the full-screen player, including device selection, playback, volume, scenes and supported input, output and EQ controls.
-- Scene alarms — Schedule saved scenes to run at a specified time.
-- One-tap sleep timer — Start a sleep timer with a single tap.
-- Audio analyzer (beta) — An optional analyzer display for visualizing audio.
-- Music sources — Access device presets, local music, shared music and network streams.
-- Customizable interface — Arrange sections, customize device icons and choose from 12 interface languages.
+## Main features
 
-Optional home-theater features include automatic monitoring and separate follower volume and channel settings for manual group switching. These features are currently in beta.
+- **One-tap device and group switching.** Select an individual device or switch to a saved group.
+- **Scenes.** Save up to 1,000 scene buttons. Each can recall a device or group and optionally start a WiiM preset, music folder or network stream.
+- **Multi-Preset (Beta).** Create up to 24 custom buttons in addition to your WiiM presets. Save input, output, EQ and volume settings for a device or group.
+- **Actions (Beta).** Run WiiM presets, Multi-Presets and group connection steps in the order you choose, across one or more rooms. Enable Actions under **Settings → Layout**.
+- **Smart Control.** Use a notification from a smart-home app to control the WiiM that’s playing or a device you choose. For example, an Alexa routine can trigger a notification that starts preset 1.
+- **AI chat.** Curious about a song you’ve just heard? Tap the chat icon in the player to prepare a question with the current title and artist, then paste it into your preferred AI chat.
+- **Full-screen player.** Show album artwork and track details in Minimal mode, or use Clock mode for a clock, calendar and weather. You can also select devices, adjust volume and access scenes from the player.
+- **Scene alarms and sleep timer.** Schedule a scene, Multi-Preset or Action for a chosen time and days, or start a sleep timer with one tap.
+- **App-managed stereo pairs.** Assign left and right channels and link the volume. A pair can also join a larger group.
+- **Audio analyzer (Beta).** Visualize audio from supported sources.
+- **Music sources.** Access WiiM presets, local music, shared music and network streams.
+- **Customizable interface.** Arrange sections, customize device icons and choose from 12 interface languages.
 
-The app also includes many other features, described in the user guide.
+Optional home-theater features include automatic monitoring and separate follower volume and channel settings for manual group switching. These features are in beta.
 
-Requirements
+## Requirements
 
-- Android 9 or later.
+- An Android phone or tablet running Android 9 or later.
 - WiiM devices reachable on the same local network.
 
-Available controls depend on the device model, firmware and playback source. App-managed stereo pairs are a Flex4WiiM feature, distinct from WiiM Home’s native stereo-pair setup.
+Available controls depend on the WiiM model, firmware and playback source. Stereo pairs created in Flex4WiiM are managed by the app. WiiM Home manages its own native stereo pairs separately.
 
-Download and user guide
+## Download and installation
 
-Limited Early Release
+Flex4WiiM is available as a limited early release. Feedback helps identify bugs and compatibility issues across WiiM devices.
 
-Flex4WiiM is now available as a limited early release for a small number of users.
+1. Read the [illustrated installation instructions](docs/manual-en/install.md).
+2. Download the APK from [GitHub Releases](https://github.com/flex4wiim/Flex4WiiM/releases).
 
-This early release is intended to help identify bugs, test compatibility across different WiiM devices, and gather feedback for further improvements. Some bugs or compatibility issues may still exist.
+## Documentation
 
-"Download APK (GitHub Releases)" (https://github.com/flex4wiim/Flex4WiiM/releases)
+The English user guide covers setup and everyday use with screenshots and step-by-step instructions. [Read it on the web](https://flex4wiim.github.io/Flex4WiiM/manual-en.html) or [browse the chapters on GitHub](docs/manual-en.md).
 
-Please read the installation instructions in the user guide before installing the app.
+The policy and technical information are collected on one page. Each link below opens the relevant section.
 
-The user guide includes installation instructions and detailed explanations of the app’s features.
+- [Privacy policy](https://flex4wiim.github.io/Flex4WiiM/privacy-policy.html#en-privacy)
+- [Android permissions](https://flex4wiim.github.io/Flex4WiiM/privacy-policy.html#en-permissions)
+- [Technical notes](https://flex4wiim.github.io/Flex4WiiM/privacy-policy.html#en-technical)
+- [Disclaimer](https://flex4wiim.github.io/Flex4WiiM/privacy-policy.html#en-disclaimer)
 
-"User Guide (v1.1.39)" (https://flex4wiim.github.io/Flex4WiiM/)
+[Read the policy and technical information on GitHub](docs/privacy-policy.md)
 
-Documentation
+## Feedback
 
-- "Privacy Policy" (https://flex4wiim.github.io/Flex4WiiM/privacy.html)
-- "Permissions" (https://flex4wiim.github.io/Flex4WiiM/permissions.html)
-- "Technical Notes" (https://flex4wiim.github.io/Flex4WiiM/technical-notes.html)
-- "Disclaimer" (https://flex4wiim.github.io/Flex4WiiM/disclaimer.html)
-
-Feedback
-
-Questions, suggestions and issue reports are welcome in the WiiM Community Forum thread.
-
-"WiiM Community Forum — Flex4WiiM Discussion" (https://forum.wiimhome.com/threads/%E2%9D%A4-wiim-controller-for-android-f4w.10640/)
-
-I’d be very interested to hear which features would be useful in your setup and anything that could be simpler or clearer.
-
-Feedback about device compatibility, unexpected behavior, bugs, or suggestions for improvement would be greatly appreciated.
+Which features work well in your setup? What could be simpler? Questions, suggestions and reports of unexpected behavior are welcome. Please include the WiiM model and what you were trying to do when reporting a problem. [Join the discussion on the WiiM Community Forum](https://forum.wiimhome.com/threads/%E2%9D%A4-wiim-controller-for-android-f4w.10640/)
 
 This repository provides app downloads and documentation. Application source code is not included.
 
-Flex4WiiM is an independent project and is not an official WiiM application.
+Flex4WiiM is an independent project with no official affiliation with WiiM.
