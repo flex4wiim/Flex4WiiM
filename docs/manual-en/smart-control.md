@@ -14,7 +14,7 @@ Say “Alexa, preset one.” An Alexa routine calls a scene in your smart-home a
 
 *From an Alexa request through a notification to preset 1 playing on WiiM.*
 
-To build this example, choose [Notification](#sc-notification) as the trigger and add P1 under [Choose music](#sc-music). At the end, tap **Copy notification text**, then **Save**. Paste the copied text into the notification sent by your smart-home scene. Each routine displays its own text.
+To build this example, choose [Notification](#sc-notification) as the trigger and add P1 under [Choose music](#sc-music). At the end, tap **Copy notification text**, then **Save**. Paste the copied text into the notification sent by your smart-home scene. Each routine displays its own text. For the example shown here, [create the Tapo shortcut](#sc-tapo), then [connect a voice phrase to it in Alexa](#sc-alexa).
 
 <a name="sc-contents"></a>
 
@@ -23,6 +23,8 @@ To build this example, choose [Notification](#sc-notification) as the trigger an
 - [Create a routine](#sc-start) and choose a trigger from [Schedule](#sc-schedule), [Notification](#sc-notification) or [Button](#sc-button).
 - Choose an action from [Choose music](#sc-music), [Playback](#sc-playback), [Volume](#sc-volume), [Audio settings](#sc-audio), [Devices and groups](#sc-groups), [Saved setups](#sc-saved) or [Wait](#sc-wait).
 - [Save a routine](#sc-finish), [manage routines from the Smart Control screen](#sc-overview) or [use buttons in sections and widgets](#sc-shortcuts).
+- [Pick a random music tile](#sc-random) or [duplicate an action](#sc-action-cards).
+- Set up a voice command with [a Tapo shortcut](#sc-tapo) and [an Alexa routine](#sc-alexa).
 - [Troubleshoot Android notifications](#sc-troubleshooting).
 
 <a name="sc-start"></a>
@@ -131,9 +133,9 @@ All three triggers use the same action picker. This example plays Release Radar 
 
 Under **Target**, select the device or group where the music should play. To always play in the same room, select that device or group by name.
 
-![AmpUltra selected as the target.](../manual-assets/images/smart-control/9137.webp)
+![Choose music with 2F as the target. Random is off, so you can select one tile.](../manual-assets/images/smart-control/choose-music.webp)
 
-*AmpUltra selected as the target.*
+*Choose music with 2F as the target. Random is off, so you can select one tile.*
 
 <a name="sc-current-device"></a>
 
@@ -175,7 +177,7 @@ Set **Shuffle** and **Repeat** if desired. **Keep current setting** leaves that 
 
 *Repeat options.*
 
-Tap a music tile. A border marks your selection. Tap **Add** at the bottom right. Back in the editor, the new card shows the music and target. Tap **Add action** to add another step, or [save the routine](#sc-finish).
+For a fixed choice, leave **Random** off and tap one music tile. A border marks your selection. Tap **Add** at the bottom right. Back in the editor, the new card shows the music and target. Tap **Add action** to add another step, or [save the routine](#sc-finish).
 
 ![Release Radar selected, with shuffle off and repeat set to all tracks.](../manual-assets/images/smart-control/9143.webp)
 
@@ -185,9 +187,27 @@ Tap a music tile. A border marks your selection. Tap **Add** at the bottom right
 
 *Release Radar appears in the action list, above Add action.*
 
+<a name="sc-random"></a>
+
+### Play a random tile from your selection
+
+In **Choose music**, pick the target device or group, then tap **Random** beside **Shuffle** and **Repeat**. Random chooses which tile to start each time the action runs. Shuffle controls the order of tracks within the music that plays.
+
+![Tap Random to turn on multiple selection.](../manual-assets/images/smart-control/random-button.webp)
+
+*Tap Random to turn on multiple selection.*
+
+Tap each tile you want to include. Selected tiles have a purple outline. Tap a selected tile again to remove it. Tap **Add** to keep the selection as a single action, then [save the routine](#sc-finish).
+
+![Random is on. Nine WiiM preset tiles are selected for this action.](../manual-assets/images/smart-control/random-selection.webp)
+
+*Random is on. Nine WiiM preset tiles are selected for this action.*
+
+For example, select WiiM presets 1 through 12 to play one of those twelve presets each time. If there are at least two choices and Flex4WiiM can identify the last tile played on this target, it chooses a different one. If it cannot identify the previous tile, it picks from the full selection.
+
 <a name="sc-action-cards"></a>
 
-### Reorder, disable or remove an action
+### Reorder, duplicate, disable or delete an action
 
 Actions run from top to bottom. To change the order, press and hold the **three-line handle (≡)** on the left of a card, drag it up or down and release it where you want it.
 
@@ -195,11 +215,13 @@ Actions run from top to bottom. To change the order, press and hold the **three-
 
 *Drag the handle on the left to reorder. The vertical dots on the right open the action menu.*
 
-Long-press the middle of a card or tap its **vertical dots (⋮)**. Choose **Disable** to skip that action while keeping it in the routine. Tap **Disabled** on the right of the card to enable it again. **Delete** removes this one action. **Cancel** closes the menu. Save the routine after making changes.
+Long-press the middle of an action card or tap its **vertical dots (⋮)**. Choose **Duplicate** to insert a copy with the same settings immediately below the original. Tap the copy to edit it independently. For example, duplicate a five-second wait, then change the duration of the second wait.
 
-![The menu for a two-second Wait action.](../manual-assets/images/smart-control/9232.webp)
+![The menu for a five-second Wait action. Duplicate copies this step.](../manual-assets/images/smart-control/action-duplicate.webp)
 
-*The menu for a two-second Wait action.*
+*The menu for a five-second Wait action. Duplicate copies this step.*
+
+Choose **Disable** to skip that action while keeping it in the routine. Tap **Disabled** on the right of the card to enable it again. **Delete** removes this one action. **Cancel** closes the menu. Save the routine after making changes.
 
 <a name="sc-playback"></a>
 
@@ -358,7 +380,7 @@ Check the routine name, trigger and action order before saving.
 
 ### Copy the text for a notification routine
 
-After choosing the sending app and adding your actions, tap **Copy notification text** at the bottom. The text shown belongs to this routine. When the button changes to **Copied ✓**, you can tap **Save**. Paste the copied string into the message that your chosen app, such as Tapo, will send.
+After choosing the sending app and adding your actions, tap **Copy notification text** at the bottom. The text shown belongs to this routine. When the button changes to **Copied ✓**, you can tap **Save**. Paste the copied string into the message that your chosen app will send. If you chose Tapo, follow [Create the Tapo shortcut](#sc-tapo).
 
 ![Tap the highlighted Copy notification text button.](../manual-assets/images/smart-control/9214.webp)
 
@@ -387,6 +409,128 @@ For a schedule or button routine, tap **Save** when the name and actions are rea
 ![Morning music is enabled and runs one action every day at 07:00.](../manual-assets/images/smart-control/9191.webp)
 
 *Morning music is enabled and runs one action every day at 07:00.*
+
+<a name="sc-tapo"></a>
+
+## Create the Tapo shortcut
+
+Use this shortcut to send the notification that starts your Flex4WiiM routine. On the Android device running Flex4WiiM, select **Tapo** as the [notification source](#sc-notification), add the actions you want, then tap [Copy notification text and Save](#sc-copy-notification).
+
+**1. Open the shortcut editor.** In the Tapo app, open the **Smart** tab and tap **+** at the top right.
+
+![Open Smart in the bottom bar.](../manual-assets/images/smart-control/tapo-smart.webp)
+
+*Open Smart in the bottom bar.*
+
+![Tap the plus button on the Smart screen.](../manual-assets/images/smart-control/tapo-add.webp)
+
+*Tap the plus button on the Smart screen.*
+
+Under **Add Smart Action**, select **Shortcuts**. On **New Shortcut**, tap **Add Action**.
+
+![Select Shortcuts.](../manual-assets/images/smart-control/tapo-shortcuts.webp)
+
+*Select Shortcuts.*
+
+![Add the first action to the shortcut.](../manual-assets/images/smart-control/tapo-add-action.webp)
+
+*Add the first action to the shortcut.*
+
+**2. Enter the notification message.** Choose **Send Me Notifications** and paste the entire notification text you copied from your own Flex4WiiM routine. Keep the numbers, spaces and hyphens exactly as copied.
+
+![Choose Send Me Notifications.](../manual-assets/images/smart-control/tapo-notification-action.webp)
+
+*Choose Send Me Notifications.*
+
+![The message field contains the text copied from Flex4WiiM.](../manual-assets/images/smart-control/tapo-message.webp)
+
+*The message field contains the text copied from Flex4WiiM.*
+
+**3. Name the shortcut.** Once **Send notification** appears under **Actions**, tap **Create**. Under **Custom Name & Icon**, tap **Name and Icon**.
+
+![Review the notification text under Actions, then tap Create.](../manual-assets/images/smart-control/tapo-create.webp)
+
+*Review the notification text under Actions, then tap Create.*
+
+![Open Name and Icon to set the name Alexa will display.](../manual-assets/images/smart-control/tapo-custom-name.webp)
+
+*Open Name and Icon to set the name Alexa will display.*
+
+In this example, paste the same text into **Name** so you can recognize it in Alexa’s scene list. Choose an icon and tap **Done**. Set **Show on Home Page** as you prefer, then tap **Save**.
+
+![The example uses the notification text as the shortcut name.](../manual-assets/images/smart-control/tapo-done.webp)
+
+*The example uses the notification text as the shortcut name.*
+
+![Save the named shortcut. Home page display is off in this example.](../manual-assets/images/smart-control/tapo-save.webp)
+
+*Save the named shortcut. Home page display is off in this example.*
+
+To check the connection, tap the saved shortcut in Tapo. Its notification should start the matching Flex4WiiM routine. To run it by voice, continue with [the Alexa setup](#sc-alexa).
+
+<a name="sc-alexa"></a>
+
+## Run the Tapo shortcut by voice with Alexa
+
+With your Tapo account linked to Alexa, the [shortcut you saved in Tapo](#sc-tapo) appears in Alexa under **Scenes**. Choose a short phrase you will remember to trigger it. The example uses “Preset one” to start WiiM preset 1 in all rooms.
+
+**1. Create a voice trigger.** In the Alexa app, open **Routines** and tap **+**. On **New Routine**, tap **Add an event** under **WHEN**.
+
+![Start a routine from the plus button in Your Routines.](../manual-assets/images/smart-control/alexa-new.webp)
+
+*Start a routine from the plus button in Your Routines.*
+
+![Add the event that will start the routine.](../manual-assets/images/smart-control/alexa-event.webp)
+
+*Add the event that will start the routine.*
+
+Select **Voice**. Enter your phrase, such as “Preset one.” To use other phrases for the same routine, tap **Add another phrase**.
+
+![Choose Voice as the event.](../manual-assets/images/smart-control/alexa-voice.webp)
+
+*Choose Voice as the event.*
+
+![Use Add another phrase to enter alternative wording.](../manual-assets/images/smart-control/alexa-phrases.webp)
+
+*Use Add another phrase to enter alternative wording.*
+
+Tap **Next** to keep the phrases. Back on the routine screen, tap **Add an action** under **ALEXA WILL**.
+
+![The example accepts “Preset one,” “Number one” or “One.”](../manual-assets/images/smart-control/alexa-next.webp)
+
+*The example accepts “Preset one,” “Number one” or “One.”*
+
+![Add the action that Alexa will run when it hears any of the phrases.](../manual-assets/images/smart-control/alexa-add-action.webp)
+
+*Add the action that Alexa will run when it hears any of the phrases.*
+
+**2. Choose the Tapo scene.** In the action list, tap **Smart Home**, then **Scenes**.
+
+![Choose Smart Home in the list of actions.](../manual-assets/images/smart-control/alexa-smart-home.webp)
+
+*Choose Smart Home in the list of actions.*
+
+![Open Scenes.](../manual-assets/images/smart-control/alexa-scenes.webp)
+
+*Open Scenes.*
+
+Choose the scene with the name you saved in Tapo. Check the name on the **Confirm** screen and tap **Add**.
+
+![Select the scene that matches the Tapo shortcut name.](../manual-assets/images/smart-control/alexa-select-scene.webp)
+
+*Select the scene that matches the Tapo shortcut name.*
+
+![Tap Add to include this scene in the Alexa routine.](../manual-assets/images/smart-control/alexa-confirm.webp)
+
+*Tap Add to include this scene in the Alexa routine.*
+
+**3. Save and try it.** If you want Alexa to speak after it calls the scene, tap **Add another action** and choose **Alexa Says**. The example adds “Playing Preset 1” after the scene and uses **The device you speak to** under **Hear Alexa from**. The spoken response is optional.
+
+![The Tapo scene is the first action. The arrow points to the optional spoken response.](../manual-assets/images/smart-control/alexa-save.webp)
+
+*The Tapo scene is the first action. The arrow points to the optional spoken response.*
+
+Tap **Save**, then say “Alexa, preset one.” Alexa runs the scene, Tapo sends the notification, and Flex4WiiM runs the actions you saved for that notification.
 
 <a name="sc-overview"></a>
 
@@ -489,7 +633,7 @@ Tap a saved routine to open **Edit routine**. Tap the **horizontal three dots (�
 
 *Manage routine for Voice, with Duplicate and edit and Delete.*
 
-**Duplicate and edit** opens a copy with the original settings. Change the name or actions, switch on **Enable this routine** when you want to use it and save. **Delete** asks you to confirm deletion of the whole routine. To remove just one step, use the [action card menu](#sc-action-cards).
+**Duplicate and edit** opens a copy with the original settings. Change the name or actions, switch on **Enable this routine** when you want to use it and save. **Delete** asks you to confirm deletion of the whole routine. To copy or remove one step, use the [action card menu](#sc-action-cards).
 
 <a name="sc-part6"></a>
 
