@@ -1,6 +1,6 @@
 # Flex4WiiM user guide
 
-Version 1.2.93
+Version 1.3.07
 
 [About Flex4WiiM on GitHub Pages](https://flex4wiim.github.io/Flex4WiiM/about.html)
 
